@@ -1,0 +1,2 @@
+# MyNotes
+MyNotes devops
